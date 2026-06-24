@@ -26,11 +26,11 @@ brute-force ground truth wherever an exact answer exists. No hand-waving.
 
 | Part | Article | Code |
 |------|---------|------|
-| 1 | *Tabular Foundation Models Solved Prediction. What About Inference?* | [`part1-prediction-vs-inference/`](part1-prediction-vs-inference/) |
-| 2 | *The Price of Exactness: Tensor Networks Meet the Knowledge Graph* | *(theory — the proof is in Part 3)* |
+| 1 | [*Tabular Foundation Models Solved Prediction. What About Inference?*](https://www.linkedin.com/pulse/tabular-foundation-models-solved-prediction-what-inference-leites-yenge/) | [`part1-prediction-vs-inference/`](part1-prediction-vs-inference/) |
+| 2 | [*The Price of Exactness: Tensor Networks Meet the Knowledge Graph*](https://www.linkedin.com/pulse/price-exactness-tensor-networks-meet-knowledge-graph-antonio-leites-iwx3f/) | *(theory — the proof is in Part 3)* |
 | 3 | *The Toy Model* | [`part3-toy-model/`](part3-toy-model/) |
 
-*(Article links to be added as each piece is published.)*
+*(Part 3's article link will be added when published.)*
 
 ---
 
@@ -68,8 +68,8 @@ the architecture, not the learned front-end.
 ## Running the notebooks
 
 ```bash
-git clone https://github.com/<USER>/<REPO_NAME>.git
-cd <REPO_NAME>
+git clone https://github.com/AntonioLeites/enterprise-inference-tensor-networks.git
+cd enterprise-inference-tensor-networks
 pip install -r requirements.txt
 jupyter notebook
 ```
